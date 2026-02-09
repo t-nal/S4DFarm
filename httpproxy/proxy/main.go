@@ -13,7 +13,7 @@ import (
 	"time"
 
 	"github.com/elazarl/goproxy"
-	"github.com/go-redis/redis/v8"
+	"github.com/redis/go-redis/v9"
 )
 
 const RedisDeadline = time.Second * 30
