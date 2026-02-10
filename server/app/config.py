@@ -6,12 +6,13 @@ CONFIG = {
     'DEBUG': os.getenv('DEBUG') == '1',
 
     'TEAMS': {
-        f'Team #{i}': f'10.60.{i}.3'
-        for i in range(0, 10)
+        f'Team #{i}': f'10.10.{i}.0'
+        for i in range(1, 9)
     },
     # 'FLAG_FORMAT': r'CTF\.Moscow\{[a-zA-Z\.0-9_-]+\}',
     # 'FLAG_FORMAT': r'VolgaCTF{[\w-]*\.[\w-]*\.[\w-]*}',
-    'FLAG_FORMAT': r'[A-Z0-9]{31}=',
+    # 'FLAG_FORMAT': r'[A-Z0-9]{31}=',
+    'FLAG_FORMAT': r'(?:\d+)_(?:\d+)_(?:\d+)_(?:[A-Za-z0-9]+)',
 
     # 'SYSTEM_PROTOCOL': 'ructf_http',
     # 'SYSTEM_URL': 'http://monitor.ructfe.org/flags',
@@ -29,7 +30,7 @@ CONFIG = {
     # The server will submit not more than SUBMIT_FLAG_LIMIT flags
     # every SUBMIT_PERIOD seconds. Flags received more than
     # FLAG_LIFETIME seconds ago will be skipped.
-    'SUBMIT_FLAG_LIMIT': 100,
+    'SUBMIT_FLAG_LIMIT': 10000,
     'SUBMIT_PERIOD': 2,
     'FLAG_LIFETIME': 5 * 60,
 
@@ -40,8 +41,8 @@ CONFIG = {
     # Password for the web interface. This key will be excluded from config
     # before sending it to farm clients.
     # ########## DO NOT FORGET TO CHANGE IT ##########
-    # 'SERVER_PASSWORD': '1234',
+    'SERVER_PASSWORD': 'AGH',
 
     # For all time-related operations
-    'TIMEZONE': 'Europe/Moscow',
+    'TIMEZONE': 'Europe/Warsaw',
 }
